@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "NBrain Saudi ZATCA Phase 1 & Phase 2 TLV QR Validation Benchmark Dataset (50 Cases)"
+message: "If you use this benchmark dataset in software testing, ERP compliance, or LLM evaluation, please cite it."
+type: dataset
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain (nbra.in) / Helwan International Technological University (HITU)"
+repository-code: "https://github.com/NBrain-Studio/zatca-tlv-benchmark"
+url: "https://nbra.in/tools/zatca-qr-inspector"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-05"
