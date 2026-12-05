@@ -40,5 +40,6 @@ An open, synthetic, CC-BY-4.0 **50-case ground-truth test suite** for validating
 ## Companion Open-Source Tools
 - **Free Browser Inspector (Zero Signup, WebMCP):** https://nbra.in/tools/zatca-qr-inspector
 - **Official ZATCA MCP Server:** https://github.com/NBrain-Studio/nbrain-zatca-mcp (`https://nbra.in/mcp`)
+- **CERN Zenodo Benchmark Paper (DOI):** https://doi.org/10.5281/zenodo.24876434
 - **Zero-Dependency Python TLV SDK (MIT):** https://github.com/NBrain-Studio/nbrain-zatca-tlv
 - **Enterprise ZATCA Phase 2 Consulting:** https://nadeembadr.com/solutions/zatca-phase-2-erp/
